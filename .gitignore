@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.qodo/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Large Data Folders (MAIN CULPRITS - 9GB!)
+docs/
+converted_docs/
+data/
+training_data/
+backups/
+models/
+qdrant_data/
+temp/
+cache/
+
+# Large Files
+*.doc
+*.docx
+*.pdf
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+
+# Logs and Runtime
+*.log
+*.txt
+app_log.txt
+logs/
+*.out
+*.err
+
+# Model Files (can be huge!)
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Generated/Downloaded Content
+generated_docs/
+downloads/
+tmp/
+temporary/
+
+# Only keep essential files:
+# *.py (Python code)
+# *.json (configs)
+# *.md (documentation)  
+# *.ps1 (PowerShell scripts)
+# requirements.txt (dependencies)
+# CLAUDE.md (project docs)
+# README.md (main docs)
+
+# Specific exceptions (files to keep)
+!requirements.txt
+!CLAUDE.md
+!README.md
+!*.json
+!dynamic_config.json
+
+# Test directories
+test_results/
+TEST-MODELA/downloads/
+TEST-MODELA/models/
+TEST-MODELA/*.bin
+TEST-MODELA/*.safetensors
+
+# GPU/CUDA cache
+.nv/
+nvidia/
+cuda_cache/
+
+# Ollama models (stored elsewhere)
+ollama_models/
+
+# Windows specific
+nul
+*.tmp
+1_2_3_4_5/
+initial_lora_dataset.jsonl
+*.jsonl
